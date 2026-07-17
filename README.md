@@ -9,7 +9,7 @@ The P3D Template repo is meant to be a template repo for quickly creating *other
 ![Stars](https://img.shields.io/github/stars/p3d-project/p3d-template?style=flat-square&color=gold)
 ![Forks](https://img.shields.io/github/forks/p3d-project/p3d-template?style=flat-square&color=blue)
 ![Last Commit](https://img.shields.io/github/last-commit/p3d-project/p3d-template?style=flat-square&color=green)
-![License](https://img.shields.io/github/license/p3d-project/p3d-template?style=flat-square)
+![License](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-red)
 
 ***[Codebase tags]***
 > Find tags at https://shields.io/
