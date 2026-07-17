@@ -16,6 +16,13 @@ The P3D Template repo is meant to be a template repo for quickly creating *other
 
 [![Discord](https://img.shields.io/discord/1498850477545357482?label=Discord&logo=discord&style=flat-square&color=5865F2)](https://discord.gg/CQnkc5gS6a)
 
+---
+
+***[RepoBeats Analytics]***
+> Create component at https://repobeats.axiom.co/
+
+---
+
 ## Legal
 ### License
 The repo is licensed under the Creative Commons **Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).**
